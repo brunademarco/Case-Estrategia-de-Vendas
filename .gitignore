@@ -1,0 +1,12 @@
+# Ignore data layers and outputs (handled via DuckDB pipeline)
+data/raw/
+data/interim/
+data/gold/
+output/
+
+# VSCode settings and virtual environments
+.vscode/
+.venv/
+
+# OS junk
+*.DS_Store
